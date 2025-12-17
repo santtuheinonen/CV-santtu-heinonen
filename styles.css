@@ -1,0 +1,152 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #19305e;
+}
+
+
+
+.cv-container{
+    max-width: 1200px;
+    width: 90%;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+
+
+.cv-container
+.työkokemus,
+.koulutus,
+.kielitaito,
+.muu-osaaminen,
+.yhteystiedot {
+    background-color: #e0dcdcb9; 
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    cursor: pointer;
+    overflow: hidden; 
+    transition: box-shadow 0.2s ease-in-out; 
+}
+
+.cv-container section h3 {
+    margin: 0;
+    padding-bottom: 5px; 
+}
+
+
+
+.cv-container section:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); 
+}
+
+
+.työkokemus-details,
+.koulutus-details,
+.kielitaito-details,
+.muu-osaaminen-details,
+.yhteystiedot-details {
+    max-height: 0; 
+    opacity: 0;
+    
+
+    transition: max-height 0.4s ease-in-out, opacity 0.4s ease;
+    
+
+    padding: 0;
+    list-style: none;
+}
+
+
+
+
+.cv-container section.active .työkokemus-details,
+.cv-container section.active .koulutus-details,
+.cv-container section.active .kielitaito-details,
+.cv-container section.active .muu-osaaminen-details,
+.cv-container section.active .yhteystiedot-details {
+    max-height: 800px; 
+    opacity: 1; 
+    margin-top: 10px; 
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+
+.cv-container section h3{
+    position: relative;
+    padding-right: 30px;
+    margin: 0;
+}
+
+
+.cv-container section h3::after{
+    content: '+';
+    position: absolute;
+    top: 50%;
+    right: 0; 
+    transform: translateY(-50%); 
+    font-size: 1.5em;
+    color: #555;
+    transition: transform 0.3s ease; 
+
+}
+
+.cv-container section.active h3::after {
+    content: '–';
+}
+
+
+.cv-container .nimi {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center; 
+    
+    margin-bottom: 30px; 
+    padding-bottom: 20px; 
+    border-bottom: 2px solid #ddd; 
+}
+
+
+.profiilikuva {
+    width: 200px; 
+    height: 200px;
+    object-fit: cover; 
+    border: 3px solid #666;
+    justify-content: flex-end;
+
+}
+
+
+.cv-container .nimi h1 {
+    margin: 0; 
+    font-size: 2.5em;
+    color: #4142a1;
+    font-weight: bold;
+}
+
+
+.cv-container .työkokemus ul li,
+.cv-container .koulutus ul li {
+    font-weight: bold;
+}
+
+
+
+.cv-container section p{
+    font-weight: lighter;
+}
+
+
+.esittely{
+    background-color: rgb(255, 255, 255);
+
+}
+
+
